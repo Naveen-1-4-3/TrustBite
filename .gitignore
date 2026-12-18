@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database and WAL sidecar files
+trustbite.db
+trustbite.db-shm
+trustbite.db-wal
+
+# User-uploaded photos (stored on the deployment volume)
+uploads/

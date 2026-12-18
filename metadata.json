@@ -1,0 +1,8 @@
+{
+  "name": "TrustBite",
+  "description": "Know What You Eat. Trust What You Order. Indian restaurant management, live online ordering, and comprehensive food transparency platform.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
